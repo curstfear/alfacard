@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8">
+<title>Визитка Альфа-Банка</title>
+<meta name="description" content="Гамидов Захид Агил Оглы, менеджер прямых продаж. Телефон, Telegram, MAX и почта.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#e3200f">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@500;700;800&display=swap">
+<style>
+:root{color-scheme:light;--red:#e3200f;--hot:#ff4a36;--deep:#a80f04;--ink:#0b0202}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--red);color:#fff;font:500 17px/1.45 Onest,"Segoe UI",Arial,sans-serif;overflow-x:clip}
+main{position:relative;min-height:100%;overflow:clip;display:grid;grid-template-columns:minmax(0,1fr);align-content:center;justify-content:center;justify-items:center;gap:32px;padding:34px 16px 0;isolation:isolate}
+.giant{position:absolute;z-index:-1;height:150%;top:-8%;right:-22%;fill:#cd1709}
+.stage{perspective:1100px;width:min(66vw,330px);container-type:inline-size;touch-action:pan-y}
+.tilt,.flip,.front{transform-style:preserve-3d}
+.tilt{transform:rotateX(var(--x,7deg)) rotateY(var(--y,-17deg));transition:transform .25s ease-out;animation:sway 9s ease-in-out infinite}
+.tilt.live{animation:none}.stage{transition:width .5s}.stage.big{width:min(86vw,360px)}.big .tilt{animation:none;transform:none}.big .back{padding:14px}.big .back svg{max-width:none}
+@keyframes sway{0%,100%{transform:rotateX(7deg) rotateY(-17deg)}50%{transform:rotateX(3deg) rotateY(15deg)}}
+.flip{position:relative;aspect-ratio:5/7;transition:transform .9s cubic-bezier(.3,1.35,.5,1);animation:enter 1.3s cubic-bezier(.2,1.1,.4,1)}
+@keyframes enter{from{transform:rotateY(-200deg) scale(.7)}}
+.flip.on{transform:rotateY(180deg)}
+.front,.back,.sheet{position:absolute;inset:0;border-radius:26px}
+.sheet,.back,.front svg,.front p,.front h1{backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.sheet{background:linear-gradient(140deg,#fff 45%,#ffe3de);box-shadow:0 50px 70px -18px #6d0700b8,0 14px 24px #8a0b0166,inset 0 0 0 1.5px #fff}
+.front{color:var(--ink)}
+.front svg{position:absolute;overflow:visible}
+.a{width:52%;left:24%;top:7%}
+.cast{fill:#c9130538;transform:translate3d(16px,18px,1px)}
+.nfc{width:26px;right:22px;top:22px;fill:none;stroke:var(--ink);stroke-width:2.6;stroke-linecap:round;transform:translateZ(10px)}
+.front h1{position:absolute;left:21px;right:14px;bottom:16.5cqw;margin:0;font-size:10.3cqw;line-height:1.02;font-weight:800;letter-spacing:-.035em;transform:translateZ(26px)}
+.front p{position:absolute;left:22px;right:14px;bottom:6.5cqw;margin:0;font-size:15px;line-height:1.25;transform:translateZ(16px)}
+.back{transform:rotateY(180deg);background:#fff;color:var(--ink);display:grid;align-content:center;justify-items:center;gap:16px;padding:22px;text-align:center;box-shadow:0 50px 70px -18px #6d0700b8}
+.back svg{width:100%;max-width:286px;display:block}
+.back p{margin:0;font-size:16px;font-weight:700;line-height:1.3}
+.side{width:min(100%,460px);display:grid;gap:12px;position:relative;z-index:1}
+.list{list-style:none;margin:0;padding:6px;background:#fff;color:var(--ink);border-radius:26px;box-shadow:0 24px 40px -22px #6d0700b0}
+.list li{display:flex;align-items:center;position:relative}
+.list li+li::before{content:"";position:absolute;top:0;left:80px;right:14px;height:1px;background:#f0dfdc}
+.row{flex:1;display:flex;align-items:center;gap:14px;min-height:76px;padding:10px;border:0;border-radius:20px;background:none;color:inherit;font:inherit;text-align:left;text-decoration:none;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.row>span{flex:1}
+.row b{display:block;font-size:19px;line-height:1.2;font-weight:700;letter-spacing:-.015em}
+.row small{display:block;margin-top:3px;font-size:16px;line-height:1.25;color:#6a504c;overflow-wrap:anywhere}
+.row:hover{background:#fff1ee}.row:active{background:#ffe0da}
+.ico{flex:none;width:52px;height:52px;border-radius:16px;display:grid;place-items:center;background:var(--c);color:#fff}
+.ico svg,.copy svg{width:27px;height:27px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.go{flex:none;width:20px;height:20px;fill:none;stroke:#b99a95;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.copy{flex:none;display:grid;justify-items:center;align-content:center;gap:2px;width:104px;min-height:60px;border:0;border-radius:16px;background:#fff1ee;color:#a80f04;font:700 13px/1.2 Onest,Arial,sans-serif;cursor:pointer;margin-right:6px}
+.copy svg{width:22px;height:22px}
+@media(max-width:479px){.copy{width:52px;min-height:52px;font-size:0;gap:0}.copy svg{width:25px;height:25px}.row{gap:12px}.row small{font-size:clamp(14px,4.1vw,16px)}.row b{font-size:clamp(17px,4.9vw,19px)}}
+.copy:active{background:#ffd9d2}
+.list :focus-visible{outline:3px solid var(--red);outline-offset:-3px}
+.main{position:sticky;bottom:0;z-index:2;margin:0 calc(50% - 50vw);background:linear-gradient(#d21a0a00,#d21a0a 16px);padding:16px calc(50vw - 50%) calc(14px + env(safe-area-inset-bottom,0px))}
+#save{width:100%;min-height:64px;display:flex;align-items:center;justify-content:center;gap:12px;border:0;border-radius:22px;background:var(--ink);color:#fff;font:700 20px/1.2 Onest,Arial,sans-serif;cursor:pointer;box-shadow:0 12px 26px -8px #4d0500}
+#save svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+#save:active{transform:scale(.98)}
+#save:focus-visible{outline:3px solid #fff;outline-offset:3px}
+#msg{position:fixed;z-index:9;left:50%;top:18px;width:max-content;max-width:min(92vw,440px);margin:0;padding:14px 20px;border-radius:18px;background:var(--ink);color:#fff;font-size:17px;font-weight:700;line-height:1.3;text-align:center;box-shadow:0 14px 34px #4d0500a0;transform:translate(-50%,-160%);visibility:hidden;transition:transform .35s cubic-bezier(.2,1.2,.4,1),visibility .35s}
+#msg.on{transform:translate(-50%,0);visibility:visible}
+@media(min-width:860px){main{grid-template-columns:minmax(0,330px) minmax(0,460px);align-items:center;gap:clamp(40px,8vw,110px);padding:32px 40px}.main{position:static;margin:0;background:none;padding:4px 0 0}.stage.big{width:100%}.stage{width:100%}.giant{right:-6%}}
+@media(prefers-reduced-motion:reduce){*,.tilt,.flip{animation:none!important;transition:none!important}}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<path id="A" fill-rule="evenodd" d="M82 0h36q9 0 12 9l49 168h-43l-10-37H74l-10 37H21L70 9q3-9 12-9ZM100 42 83 105h34ZM21 208h158v38H21Z"/>
+<linearGradient id="face" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff6a52"/><stop offset=".42" stop-color="#f5301f"/><stop offset="1" stop-color="#d91606"/></linearGradient></defs></svg>
+<main>
+<svg class="giant" viewBox="0 0 200 250" aria-hidden="true"><use href="#A"/></svg>
+<div class="stage" id="stage"><div class="tilt" id="tilt"><div class="flip" id="flip">
+<div class="front" id="front"><div class="sheet"></div>
+<svg class="nfc" viewBox="0 0 26 26" aria-hidden="true"><path d="M4 9q3 4 0 8M10 6q5 7 0 14M16 3q8 10 0 20"/></svg>
+<h1 id="name"></h1><p id="role"></p></div>
+<div class="back" id="back" aria-hidden="true"><div id="qr"></div><p>Наведите камеру, чтобы добавить контакт</p></div>
+</div></div></div>
+<div class="side">
+<ul class="list" id="list"></ul>
+<ul class="list" id="more"></ul>
+<div class="main"><button id="save"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="8" r="4"/><path d="M3 20c0-4 3-6 7-6 1.5 0 2.8.3 4 .8M18 14v7M14.5 17.5h7"/></svg>Сохранить контакт</button></div>
+</div>
+<p id="msg" role="status"></p>
+</main>
+<script src="qrcode.js"></script>
+<script>{
+// Данные визитки: меняйте только этот блок
+const me={
+  last:'Гамидов', first:'Захид', middle:'Агил Оглы',
+  role:'Менеджер прямых продаж', org:'Альфа-Банк',
+  phone:'+7 916 232-97-07', email:'zgamidov@alfabank.ru',
+  telegram:'gulskiy',     // ник без @
+  max:'https://max.ru/u/f9LHodD0cOJ3UZkpJEdjaO15iaJoGghUpOzXQlQvThi4vM8qOtpwoEWoDII',
+  site:'alfabank.ru'
+};
+const $=i=>document.getElementById(i), phone=!matchMedia('(pointer:fine)').matches;
+let timer;const say=t=>{$('msg').textContent=t;$('msg').classList.add('on');clearTimeout(timer);timer=setTimeout(()=>$('msg').classList.remove('on'),4500)};
+$('name').append(me.last,document.createElement('br'),me.first,document.createElement('br'),me.middle);
+$('role').textContent=me.role;
+
+// Объёмная буква: стопка слоёв по глубине
+const layer=(cls,fill,z)=>`<svg class="a ${cls}" viewBox="0 0 200 250" aria-hidden="true" style="${z==null?'':`transform:translateZ(${z}px)`}"><use href="#A" ${fill?`fill="${fill}"`:''}/></svg>`;
+let s=layer('cast','',null);
+for(let z=2;z<40;z+=2)s+=layer('',z<14?'#8f0b02':'#a80f04',z);
+$('front').insertAdjacentHTML('beforeend',s+layer('','url(#face)',40));
+
+const icons={
+  phone:'<path d="M6.5 3.5h3l1.7 4.3-2.2 1.6a12 12 0 0 0 5.6 5.6l1.6-2.2 4.3 1.7v3a2.5 2.5 0 0 1-2.7 2.5A16.5 16.5 0 0 1 4 6.2a2.5 2.5 0 0 1 2.5-2.7Z"/>',
+  plane:'<path d="m21 4-3.2 16-6-4.6L8.6 19l-.8-5.6L3 11.5 21 4ZM7.8 13.4 17 7.5l-5.2 7.9"/>',
+  chat:'<path d="M12 4c5 0 9 3.3 9 7.6s-4 7.6-9 7.6c-1.2 0-2.3-.2-3.3-.5L4 20.5l1.2-3.7C3.8 15.4 3 13.6 3 11.6 3 7.3 7 4 12 4ZM8 11.7h.01M12 11.7h.01M16 11.7h.01"/>',
+  mail:'<rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7.5 8 6 8-6"/>',
+  qr:'<rect x="4" y="4" width="6" height="6" rx="1"/><rect x="14" y="4" width="6" height="6" rx="1"/><rect x="4" y="14" width="6" height="6" rx="1"/><path d="M14 14h2v2M20 14v2M14 20h2M19 19.5h1"/>',
+  globe:'<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c5 5.5 5 12.5 0 18M12 3c-5 5.5-5 12.5 0 18"/>',
+  copy:'<rect x="8" y="8" width="12" height="12" rx="2.5"/><path d="M16 5.5A2 2 0 0 0 14 4H6a2 2 0 0 0-2 2v8a2 2 0 0 0 1.5 2"/>'
+};
+const svg=(n,c='')=>`<svg ${c} viewBox="0 0 24 24" aria-hidden="true">${icons[n]}</svg>`;
+const copy=async(v,ok)=>{try{await navigator.clipboard.writeText(v);say(ok)}catch{say('Скопируйте вручную: '+v)}};
+
+// Строка целиком нажимается; у телефона и почты справа ещё кнопка «Скопировать»
+const add=(list,{icon,color,title,sub,href,copied,id,click})=>{
+  const li=document.createElement('li'),el=document.createElement(href?'a':'button');
+  el.className='row';if(id)el.id=id;if(href)el.href=href;
+  el.innerHTML=`<i class="ico" style="--c:${color}">${svg(icon)}</i><span><b></b><small></small></span>`;
+  el.querySelector('b').textContent=title;el.querySelector('small').textContent=sub;
+  if(click)el.onclick=click;
+  li.append(el);
+  if(copied){
+    // На компьютере звонок и почта могут не открыться, поэтому сразу копируем
+    if(!phone)el.onclick=()=>copy(sub,copied);
+    const c=document.createElement('button');c.className='copy';c.innerHTML=svg('copy')+'Скопировать';
+    c.setAttribute('aria-label','Скопировать: '+sub);c.onclick=()=>copy(sub,copied);li.append(c);
+  }else el.insertAdjacentHTML('beforeend','<svg class="go" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>');
+  $(list).append(li);
+};
+add('list',{icon:'phone',color:'#e3200f',title:'Позвонить',sub:me.phone,href:'tel:'+me.phone.replace(/[^+\d]/g,''),copied:'Номер скопирован'});
+if(me.telegram)add('list',{icon:'plane',color:'#1c8fc9',title:'Написать в Telegram',sub:'@'+me.telegram,href:'https://t.me/'+me.telegram});
+if(me.max)add('list',{icon:'chat',color:'linear-gradient(135deg,#2f7bff,#7a3df0)',title:'Написать в MAX',sub:'Откроется чат',href:me.max});
+add('list',{icon:'mail',color:'#0b0202',title:'Отправить письмо',sub:me.email,href:'mailto:'+me.email,copied:'Почта скопирована'});
+add('more',{icon:'qr',color:'#a80f04',id:'turn',title:'Показать QR-код',sub:'Поделиться контактом',click:()=>toggle()});
+add('more',{icon:'globe',color:'#a80f04',title:'Сайт банка',sub:me.site,href:'https://'+me.site});
+
+const vcard=full=>['BEGIN:VCARD','VERSION:3.0',`N:${me.last};${me.first};${me.middle};;`,`FN:${me.last} ${me.first} ${me.middle}`,`ORG:${me.org}`,`TITLE:${me.role.replace(/,/g,'\\,')}`,
+ `TEL;TYPE=CELL:${me.phone.replace(/[^+\d]/g,'')}`,`EMAIL:${me.email}`,me.telegram&&`URL:https://t.me/${me.telegram}`,me.max&&`URL:${me.max}`,full&&`URL:https://${me.site}`,'END:VCARD'].filter(Boolean).join('\r\n');
+if(window.qrcode){
+  qrcode.stringToBytes=t=>[...new TextEncoder().encode(t)];
+  const q=qrcode(0,'L');q.addData(vcard(false));q.make();$('qr').innerHTML=q.createSvgTag({cellSize:4,margin:8,scalable:true});
+}else $('qr').textContent='QR-код не загрузился. Обновите страницу.';
+$('qr').style.width='100%';
+
+const turn=on=>{$('stage').onpointerleave();$('flip').classList.toggle('on',on);$('stage').classList.toggle('big',on);$('front').setAttribute('aria-hidden',on);$('back').setAttribute('aria-hidden',!on);
+  $('turn').querySelector('b').textContent=on?'Скрыть QR-код':'Показать QR-код';
+  if(on)scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})};
+const toggle=()=>turn(!$('flip').classList.contains('on'));
+$('stage').onclick=toggle;
+
+$('stage').onpointermove=e=>{if(e.pointerType!=='mouse'||$('stage').classList.contains('big'))return;const r=$('stage').getBoundingClientRect(),t=$('tilt');t.classList.add('live');
+  t.style.setProperty('--y',((e.clientX-r.left)/r.width-.5)*44+'deg');t.style.setProperty('--x',-((e.clientY-r.top)/r.height-.5)*30+'deg')};
+$('stage').onpointerleave=()=>{const t=$('tilt');t.style.removeProperty('--x');t.style.removeProperty('--y');t.classList.remove('live')};
+
+// Готовый файл: iPhone сразу открывает карточку контакта, Android скачивает её.
+// При смене данных обновите и contact.vcf
+$('save').onclick=()=>{say('Подтвердите добавление контакта или откройте скачанный файл');location.href='contact.vcf'};
+}</script></body></html>
